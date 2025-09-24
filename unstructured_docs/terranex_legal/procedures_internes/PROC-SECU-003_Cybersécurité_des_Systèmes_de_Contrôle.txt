@@ -1,0 +1,81 @@
+PROCÉDURE INTERNE Terranex
+Cybersécurité des Systèmes de Contrôle-Commande
+
+RÉFÉRENCE : PROC-SECU-003
+VERSION : 2.0
+DATE : 01/09/2025
+RESPONSABLE : RSSI Terranex
+
+1. PÉRIMÈTRE DE SÉCURITÉ
+1.1 SYSTÈMES CRITIQUES
+- SCADA de supervision réseau
+- Systèmes de télémesure (comptage gaz)
+- Automates de sécurité (arrêts d'urgence)
+- Réseaux de communication industrielle
+
+1.2 CLASSIFICATION SENSIBILITÉ
+- TRÈS CRITIQUE : Arrêt d'urgence, sécurité
+- CRITIQUE : Supervision, contrôle
+- IMPORTANT : Télémesure, reporting
+- STANDARD : Administration, bureautique
+
+2. MESURES DE PROTECTION
+2.1 ARCHITECTURE RÉSEAU
+- Segmentation : Zones étanches par criticité
+- Firewall industriels : Filtrage applicatif
+- DMZ : Zone démilitarisée pour échanges externes
+- Chiffrement : Communications intersites
+
+2.2 AUTHENTIFICATION RENFORCÉE
+- Double authentification : Systèmes critiques
+- Cartes à puce : Accès sites sensibles
+- Biométrie : Salles de contrôle principales
+- Gestion des habilitations : Principe du moindre privilège
+
+3. SURVEILLANCE ET DÉTECTION
+3.1 MONITORING 24h/24
+- SOC (Security Operations Center) : Surveillance continue
+- SIEM : Corrélation d'événements sécurité
+- Sondes réseau : Détection intrusions
+- Analyse comportementale : Détection anomalies
+
+3.2 INDICATEURS D'ALERTE
+- Tentatives connexion anormales
+- Modifications configuration non autorisées
+- Communications vers l'extérieur suspectes
+- Comportements utilisateurs atypiques
+
+4. GESTION DES INCIDENTS CYBER
+4.1 CLASSIFICATION CYBER-INCIDENTS
+- NIVEAU 1 : Tentative bloquée, pas d'impact
+- NIVEAU 2 : Intrusion limitée, impact mineur
+- NIVEAU 3 : Compromission système, impact majeur
+- NIVEAU 4 : Attaque massive, arrêt production
+
+4.2 RÉPONSE GRADUÉE
+NIVEAU 1-2 :
+- Investigation équipe sécurité
+- Renforcement surveillance
+- Rapport interne
+
+NIVEAU 3-4 :
+- Cellule de crise activée
+- Isolation systèmes compromis
+- Notification ANSSI sous 24h
+- Communication institutionnelle
+
+5. CONTINUITÉ D'ACTIVITÉ
+5.1 PLANS DE SECOURS
+- Mode dégradé : Fonctionnement manuel
+- Sites de repli : Centres de contrôle secondaires
+- Sauvegarde données : Temps réel + quotidienne
+- Tests réguliers : Trimestriels
+
+5.2 RÉCUPÉRATION POST-INCIDENT
+- Analyse forensique : Conservation preuves
+- Reconstruction systèmes : Environnement sain
+- Tests de non-régression : Validation complète
+- Retour exploitation : Validation direction
+
+Cette procédure suit les recommandations ANSSI.
+Mise à jour selon évolution menaces cyber.

@@ -1,0 +1,136 @@
+COMMISSION DE RÉGULATION DE L'ÉNERGIE
+Délibération du 8/8/2020
+
+DÉLIBÉRATION N° 2020-004
+Portant sur reporting producteurs dans les réseaux de transport
+
+La Commission de régulation de l'énergie (CRE),
+
+VU le code de l'énergie, notamment ses articles L. 134-1 et suivants ;
+VU la directive 2009/73/CE du Parlement européen et du Conseil du 13 juillet 2009 ;
+VU la délibération de la CRE du 27/1/2019 ;
+VU la consultation publique du 7/12/2020 ;
+
+CONSIDÉRANT que le développement du biométhane contribue aux objectifs 
+de transition énergétique de la France ;
+
+CONSIDÉRANT la nécessité d'adapter la réglementation aux évolutions 
+technologiques et aux enjeux de sécurité ;
+
+CONSIDÉRANT les observations des gestionnaires de réseaux et des producteurs ;
+
+DÉCIDE :
+
+ARTICLE 1 - DISPOSITIONS GÉNÉRALES
+1.1 CHAMP D'APPLICATION
+La présente délibération s'applique à tous les sites d'injection de biométhane 
+raccordés aux réseaux de transport, quelle que soit leur technologie de production.
+
+1.2 DÉFINITIONS
+- Biométhane : Gaz produit à partir de biomasse par méthanisation ou gazéification
+- Point d'injection : Interface entre installation producteur et réseau transport
+- Gestionnaire de réseau : Terranex pour le réseau de transport
+- Producteur : Exploitant d'une installation de production de biométhane
+
+ARTICLE 2 - REPORTING PRODUCTEURS
+2.1 SPÉCIFICATIONS TECHNIQUES
+Pour reporting producteurs, les exigences suivantes s'appliquent :
+- Conformité aux normes européennes EN 16723-1
+- Respect des seuils définis en annexe technique
+- Contrôles selon fréquences réglementaires
+- Documentation complète obligatoire
+
+2.2 MODALITÉS DE CONTRÔLE
+- Contrôles périodiques par organismes agréés
+- Audits inopinés de la CRE
+- Auto-contrôles producteurs
+- Supervision continue gestionnaires réseau
+
+ARTICLE 3 - OBLIGATIONS DES PRODUCTEURS
+3.1 OBLIGATIONS TECHNIQUES
+- Respect des spécifications de qualité
+- Maintenance préventive selon planning
+- Formation personnel aux procédures
+- Mise à jour équipements selon évolution normative
+
+3.2 OBLIGATIONS ADMINISTRATIVES
+- Déclaration mensuelle de production
+- Transmission analyses qualité
+- Rapport annuel d'activité
+- Notification incidents sous 24h
+
+ARTICLE 4 - OBLIGATIONS DES GESTIONNAIRES DE RÉSEAU
+4.1 OBLIGATIONS OPÉRATIONNELLES
+- Maintien capacité d'injection contractuelle
+- Supervision qualité gaz transporté
+- Coordination équilibrage réseau
+- Gestion des situations d'urgence
+
+4.2 OBLIGATIONS DE REPORTING
+- Bilan mensuel injection par site
+- Rapport annuel développement biométhane
+- Notification incidents à la CRE
+- Statistiques qualité trimestrielles
+
+ARTICLE 5 - SANCTIONS ET CONTRÔLES
+5.1 SANCTIONS ADMINISTRATIVES
+En cas de manquement aux obligations :
+- Mise en demeure : 30 jours pour régularisation
+- Amende administrative : 0,5% à 3% du chiffre d'affaires
+- Suspension temporaire : 1 à 6 mois
+- Retrait d'autorisation : En cas de faute grave
+
+5.2 PROCÉDURE CONTRADICTOIRE
+- Notification griefs : Courrier recommandé
+- Délai de réponse : 30 jours calendaires
+- Audition : Devant commission spécialisée
+- Décision motivée : Sous 60 jours
+
+ARTICLE 6 - RECOURS ET CONTENTIEUX
+6.1 RECOURS ADMINISTRATIF
+- Recours gracieux : Auprès de la CRE (2 mois)
+- Recours hiérarchique : Ministre (2 mois)
+- Médiation : Médiateur national de l'énergie
+
+6.2 RECOURS CONTENTIEUX
+- Juridiction compétente : Cour d'appel de Paris
+- Délai : 2 mois à compter de la notification
+- Représentation : Avocat obligatoire
+- Procédure : Référé possible si urgence
+
+ARTICLE 7 - DISPOSITIONS TRANSITOIRES
+7.1 ENTRÉE EN VIGUEUR
+La présente délibération entre en vigueur le 1er janvier 2021.
+
+7.2 DISPOSITIONS ABROGÉES
+Sont abrogées les dispositions contraires de la délibération 2019-088.
+
+7.3 MESURES TRANSITOIRES
+Les contrats en cours s'adaptent aux nouvelles dispositions dans un délai de 6 mois.
+
+ARTICLE 8 - PUBLICATION ET NOTIFICATION
+La présente délibération est publiée au Journal officiel de la République française.
+Elle est notifiée aux gestionnaires de réseaux et aux producteurs concernés.
+
+Fait à Paris, le 10/9/2020
+
+Le Président de la Commission de régulation de l'énergie
+Jean CASTEX
+
+Les membres de la Commission :
+- Mme Catherine EDWIGE, Vice-présidente
+- M. Ivan FAUCHEUX, Commissaire  
+- Mme Laure REINHART, Commissaire
+- M. Jean-Laurent LASTELLE, Commissaire
+
+ANNEXES :
+- Annexe 1 : Spécifications techniques détaillées
+- Annexe 2 : Modèles de reporting
+- Annexe 3 : Grilles tarifaires
+- Annexe 4 : Procédures de contrôle
+
+RÉFÉRENCES :
+- Code de l'énergie : L.134-1 à L.134-35
+- Directive 2009/73/CE (marché intérieur du gaz)
+- Règlement UE 2017/460 (codes réseau transport)
+- Norme EN 16723-1 (spécifications biométhane)

@@ -1,0 +1,188 @@
+ACCORD DE QUALITÉ RENFORCÉE
+Terranex - Gestionnaire du Réseau de Transport de Gaz
+
+CONTRAT N° : CTR-2022-4552
+DATE DE SIGNATURE : 27/09/2022
+DURÉE : 15 ans renouvelable
+RÉVISION ANNUELLE : Obligatoire selon tarifs CRE
+
+PARTIES :
+PARTIE 1 : Terranex (ex-GRT Gaz)
+SIRET : 123 456 789 00012
+Siège social : 6 rue Condorcet, 75009 Paris
+Représentée par : M. Jean MARTIN, Directeur Général
+
+PARTIE 2 : AlpineBio Energie
+Producteur de biométhane agréé
+Région d'exploitation : Auvergne-Rhône-Alpes
+Technologie : Pyrogazéification
+
+SITE DE PRODUCTION CONCERNÉ :
+- Capacité nominale : 23.4 MWh/jour
+- Capacité maximale autorisée : 28.1 MWh/jour
+- Technologie de production : Pyrogazéification
+- Point d'injection réseau : Déterminé selon étude technique
+
+ARTICLE 1 - OBJET DU CONTRAT
+Le présent accord de qualité renforcée définit les conditions techniques, 
+commerciales et juridiques pour l'injection de biométhane produit par 
+AlpineBio Energie dans le réseau de transport géré par Terranex.
+
+ARTICLE 2 - SPÉCIFICATIONS TECHNIQUES
+2.1 QUALITÉ DU GAZ
+- PCS (Pouvoir Calorifique Supérieur) : 10,5 à 11,5 kWh/m³
+- Indice de Wobbe : 12,8 à 13,5 MJ/m³ (0°C, 1013,25 mbar)
+- Teneur en H2S : ≤ 5 mg/m³ (soit ≤ 3,5 ppm)
+- Teneur en CO2 : ≤ 3% molaire
+- Teneur en O2 : ≤ 0,01% molaire
+- Point de rosée eau : ≤ -5°C à 70 bar
+
+2.2 PRESSION D'INJECTION
+- Pression nominale : 40 bar
+- Tolérance : ±5% de la pression nominale
+- Surpression maximale : +10% (arrêt automatique)
+
+2.3 DÉBIT ET MODULATION
+- Débit nominal : 6065 m³/h
+- Modulation autorisée : 20% à 100% du débit nominal
+- Rampe de montée : maximum 10%/heure
+- Préavis modulation > 50% : 4 heures minimum
+
+ARTICLE 3 - OBLIGATIONS QUALITÉ ET PÉNALITÉS
+3.1 CONTRÔLES QUALITÉ
+- Analyses quotidiennes : PCS, Wobbe, H2S, CO2
+- Analyses hebdomadaires : Chromatographie complète
+- Analyses mensuelles : Métaux lourds, COV
+- Laboratoire agréé : Certification ISO 17025
+
+3.2 PÉNALITÉS NON-CONFORMITÉ
+- H2S > 5 ppm : Arrêt immédiat + 500€/heure d'arrêt réseau
+- CO2 > 3% : Pénalité 50€/MWh injecté non-conforme
+- PCS hors plage : Pénalité 20€/MWh + obligation correction sous 48h
+- Non-conformité répétée (>3/mois) : Suspension temporaire 30 jours
+
+3.3 BONUS QUALITÉ EXCEPTIONNELLE
+- PCS > 11 kWh/m³ : Bonus 30€/MWh
+- H2S < 1 ppm : Bonus 10€/MWh
+- Conformité 100% mensuelle : Bonus 500€/mois
+
+ARTICLE 4 - OBLIGATIONS OPÉRATIONNELLES
+4.1 DISPONIBILITÉ
+- Taux de disponibilité minimal : 95% annuel
+- Arrêts programmés : Préavis 15 jours calendaires
+- Arrêts d'urgence : Notification immédiate (24h/24)
+- Maintenance majeure : Coordination avec planning Terranex
+
+4.2 REPORTING
+- Données quotidiennes : Production, qualité, incidents
+- Rapport mensuel : Bilan technique et commercial
+- Rapport annuel : Performance, investissements, projections
+- Transmission : Portail sécurisé Terranex + CRE
+
+ARTICLE 5 - CONDITIONS COMMERCIALES
+5.1 TARIFICATION (2022)
+- Tarif de base injection : 2,50 €/MWh injecté
+- Majoration technologie innovante : +0,50 €/MWh (pyrogazéification)
+- Majoration qualité premium : +0,30 €/MWh (PCS > 11)
+- Tarif évolutif selon délibérations CRE annuelles
+
+5.2 FACTURATION
+- Périodicité : Mensuelle
+- Base de calcul : Énergie injectée mesurée au point de livraison
+- Délai de paiement : 30 jours date de facture
+- Pénalités de retard : 3% par mois de retard
+
+5.3 GARANTIES FINANCIÈRES
+- Garantie bancaire : 6 mois de facturation prévisionnelle
+- Assurance responsabilité civile : 10 M€ minimum
+- Assurance exploitation : Couverture pertes d'exploitation
+
+ARTICLE 6 - GESTION DES INCIDENTS
+6.1 CLASSIFICATION
+- Incident mineur : Impact < 1 MWh/h, résolution < 4h
+- Incident majeur : Impact > 1 MWh/h ou résolution > 4h
+- Incident critique : Risque sécurité ou environnemental
+
+6.2 PROCÉDURES D'URGENCE
+- Notification Terranex : Immédiate (astreinte 24h/24)
+- Arrêt d'urgence : Sous 30 minutes maximum
+- Rapport d'incident : Sous 48 heures
+- Investigation : Conjointe si incident majeur/critique
+
+6.3 RESPONSABILITÉS
+- Incident imputable au producteur : Pénalités selon grille
+- Incident imputable à Terranex : Indemnisation intégrale
+- Force majeure : Pas d'indemnisation mutuelle
+- Faute inexcusable : Résiliation possible
+
+ARTICLE 7 - ÉVOLUTION RÉGLEMENTAIRE
+7.1 ADAPTATION AUTOMATIQUE
+Le contrat s'adapte automatiquement aux évolutions :
+- Délibérations CRE (tarifs, spécifications)
+- Normes techniques (AFNOR, ISO, CEN)
+- Réglementation européenne (directives gaz)
+- Code de l'énergie français
+
+7.2 RÉVISION CONTRACTUELLE
+- Révision annuelle obligatoire (avant 31 décembre)
+- Révision exceptionnelle si changement réglementaire majeur
+- Négociation amiable privilégiée
+- Médiation CRE en cas de désaccord
+
+ARTICLE 8 - RÉSILIATION ET LITIGES
+8.1 CAUSES DE RÉSILIATION
+- Non-respect qualité chronique (>10 incidents/an)
+- Défaut de paiement > 90 jours
+- Non-conformité sécurité grave
+- Cessation d'activité du producteur
+- Modification réglementaire incompatible
+
+8.2 PROCÉDURE DE RÉSILIATION
+- Mise en demeure préalable (30 jours)
+- Période de régularisation (60 jours)
+- Résiliation définitive avec préavis (6 mois)
+- Liquidation des comptes et garanties
+
+8.3 RÈGLEMENT DES LITIGES
+- Médiation préalable obligatoire (CRE ou médiateur agréé)
+- Juridiction compétente : Tribunal de commerce de Paris
+- Droit applicable : Droit français
+- Expertise technique : Organismes agréés CRE
+
+ARTICLE 9 - DISPOSITIONS PARTICULIÈRES
+9.1 TECHNOLOGIE PYROGAZÉIFICATION
+Spécifications renforcées pour pyrogazéification :
+- Analyses COV quotidiennes (6 premiers mois)
+- Contrôle métaux lourds hebdomadaire
+- Validation organisme tiers mensuelle
+- Reporting CRE renforcé
+
+9.2 DÉVELOPPEMENT FUTUR
+- Option d'extension capacité : +20% sans avenant
+- Nouveaux points d'injection : Avenant nécessaire
+- Technologies complémentaires : Négociation au cas par cas
+
+SIGNATURES :
+Terranex : ________________               AlpineBio Energie : ________________
+Jean MARTIN                            [Représentant légal]
+Directeur Général
+
+Date : 02/08/2022
+Lieu : Paris
+
+ANNEXES CONTRACTUELLES :
+- Annexe 1 : Spécifications techniques détaillées
+- Annexe 2 : Procédures opérationnelles
+- Annexe 3 : Grille tarifaire et pénalités
+- Annexe 4 : Plan du point d'injection
+- Annexe 5 : Protocoles d'urgence
+- Annexe 6 : Modèles de reporting
+
+RÉFÉRENCES RÉGLEMENTAIRES :
+- Code de l'énergie, articles L.452-1 à L.452-5
+- Délibération CRE 2022-001 du 15/01/2022
+- Norme NF EN 16723-1 (spécifications biométhane)
+- Arrêté du 23/11/2011 (qualité gaz naturel)
+
+Document généré le : 23/09/2025 14:01
+Version : 2022.3

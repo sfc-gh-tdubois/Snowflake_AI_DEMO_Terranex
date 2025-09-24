@@ -1,0 +1,86 @@
+PROCÉDURE INTERNE Terranex
+Gestion des Arrêts de Postes > 24 heures
+
+RÉFÉRENCE : PROC-OPER-002
+VERSION : 4.1
+DATE : 20/09/2025
+RESPONSABLE : Direction Exploitation
+
+1. CLASSIFICATION DES ARRÊTS PROLONGÉS
+1.1 ARRÊT PROGRAMMÉ (MAINTENANCE)
+- Planification : 6 mois à l'avance minimum
+- Coordination producteurs : Réunion préparatoire
+- Solutions alternatives : Postes de délestage
+- Communication : CRE + producteurs + collectivités
+
+1.2 ARRÊT TECHNIQUE NON PROGRAMMÉ
+- Panne équipement critique
+- Défaillance système de sécurité
+- Problème infrastructure (canalisation, compression)
+- Cyber-incident sur systèmes de contrôle
+
+1.3 ARRÊT RÉGLEMENTAIRE
+- Ordre CRE ou autorité compétente
+- Non-conformité sécurité grave
+- Investigation accident/incident
+- Mise aux normes obligatoire
+
+2. PLAN DE CONTINUITÉ RÉSEAU
+2.1 ÉVALUATION IMPACT (0-2 heures)
+- Capacité totale perdue : Calcul automatique
+- Producteurs impactés : Liste et notification
+- Solutions de délestage : Postes alternatifs disponibles
+- Impact consommateurs finaux : Évaluation risque
+
+2.2 ACTIVATION PLAN B (2-6 heures)
+- Réorientation flux : Postes voisins
+- Augmentation capacité : Postes non saturés
+- Coordination GRT Gaz : Si interconnexion nécessaire
+- Communication institutionnelle : Préfecture, CRE
+
+2.3 GESTION LONG TERME (>24 heures)
+- Solutions temporaires : Équipements mobiles
+- Priorisation injections : Sites critiques d'abord
+- Négociation délais : Avec producteurs impactés
+- Plan de rattrapage : Post-remise en service
+
+3. OBLIGATIONS RÉGLEMENTAIRES
+3.1 DÉCLARATIONS OBLIGATOIRES
+- CRE : Notification sous 24h si capacité > 20 MWh/j
+- Préfecture : Information si risque sécurité publique
+- DREAL : Si impact environnemental potentiel
+- Producteurs : Notification contractuelle sous 2h
+
+3.2 REPORTING RENFORCÉ
+- Rapport quotidien : Évolution situation
+- Point hebdomadaire : CRE et parties prenantes
+- Bilan final : Causes, actions, préventions
+- Capitalisation : Base de données retour d'expérience
+
+4. INDEMNISATIONS ET RESPONSABILITÉS
+4.1 PRODUCTEURS IMPACTÉS
+- Indemnisation standard : 80% du CA perdu
+- Indemnisation majorée : 100% si faute Terranex
+- Plafond annuel : 500 000€ par producteur
+- Franchise : 24h (pas d'indemnisation première journée)
+
+4.2 CONSOMMATEURS FINAUX
+- Continuité service : Obligation de moyens
+- Solutions alternatives : Coordination distributeurs
+- Communication : Transparence sur délais
+- Compensation : Selon réglementation distribution
+
+5. RETOUR D'EXPÉRIENCE
+- Débriefing : Sous 15 jours post-incident
+- Plan d'actions : Préventions futures
+- Mise à jour procédures : Si nécessaire
+- Formation équipes : Leçons apprises
+
+CONTACTS D'URGENCE 24h/24 :
+- Astreinte technique : 01.45.XX.XX.XX
+- Direction exploitation : 01.45.XX.XX.XX
+- CRE (urgence) : 01.44.XX.XX.XX
+- Préfecture (sécurité) : 01.40.XX.XX.XX
+
+Révision : Annuelle ou après incident majeur
+Prochaine révision : Septembre 2026

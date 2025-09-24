@@ -1,0 +1,96 @@
+PROCÉDURE INTERNE Terranex
+Communication de Crise et Gestion des Médias
+
+RÉFÉRENCE : PROC-COM-006
+VERSION : 1.8
+DATE : 25/08/2025
+RESPONSABLE : Direction Communication
+
+1. DÉCLENCHEMENT COMMUNICATION DE CRISE
+1.1 CRITÈRES DE DÉCLENCHEMENT
+- Incident sécurité avec impact externe
+- Arrêt réseau > 48h affectant > 100 MW
+- Pollution environnementale significative
+- Médiatisation négative importante
+- Mise en cause responsabilité Terranex
+
+1.2 ACTIVATION CELLULE DE CRISE
+- Directeur Général : Chef de cellule
+- Directeur Communication : Porte-parole
+- Directeur Technique : Expert technique
+- Directeur Juridique : Aspects réglementaires
+- RSSI : Si incident cyber
+
+2. STRATÉGIE DE COMMUNICATION
+2.1 PRINCIPES DIRECTEURS
+- Transparence : Information factuelle uniquement
+- Rapidité : Première communication sous 2h
+- Cohérence : Message unique coordonné
+- Responsabilité : Reconnaissance si faute avérée
+
+2.2 PUBLICS CIBLES PRIORITAIRES
+- Autorités : CRE, préfecture, DREAL
+- Producteurs : Information directe et régulière
+- Médias : Conférence de presse si nécessaire
+- Riverains : Information via collectivités locales
+- Salariés : Communication interne prioritaire
+
+3. OUTILS DE COMMUNICATION
+3.1 COMMUNICATION INSTITUTIONNELLE
+- Communiqué de presse : Validation DG obligatoire
+- Site web Terranex : Bandeau information
+- Réseaux sociaux : Messages coordonnés
+- Courriers officiels : Autorités et partenaires
+
+3.2 COMMUNICATION TECHNIQUE
+- Notes techniques : Experts et journalistes spécialisés
+- Webinaires : Producteurs et parties prenantes
+- FAQ : Questions récurrentes anticipées
+- Dossier de presse : Éléments techniques détaillés
+
+4. GESTION DES MÉDIAS
+4.1 RELATIONS PRESSE
+- Journalistes spécialisés : Contact privilégié
+- Agences de presse : Information simultanée
+- Médias locaux : Proximité géographique
+- Médias nationaux : Si impact significatif
+
+4.2 INTERVIEWS ET DÉCLARATIONS
+- Porte-parole unique : Directeur Communication
+- Messages clés : Validation préalable cellule
+- Interdictions : Spéculations, accusations
+- Formation média : Obligatoire porte-paroles
+
+5. COMMUNICATION INTERNE
+5.1 INFORMATION SALARIÉS
+- Note interne : Diffusion immédiate
+- Réunions équipes : Managers de proximité
+- Intranet : Mise à jour continue
+- Hotline interne : Questions collaborateurs
+
+5.2 COORDINATION OPÉRATIONNELLE
+- Points réguliers : Cellule de crise
+- Remontées terrain : Équipes opérationnelles
+- Ajustements : Messages selon évolution
+- Clôture : Communication fin de crise
+
+6. SUIVI POST-CRISE
+6.1 ÉVALUATION COMMUNICATION
+- Retombées médias : Analyse quantitative/qualitative
+- Perception publique : Sondages si nécessaire
+- Leçons apprises : Amélioration procédures
+- Formation : Mise à jour selon REX
+
+6.2 CAPITALISATION
+- Base de données : Crises précédentes
+- Bonnes pratiques : Diffusion interne
+- Mise à jour : Procédures et outils
+- Veille : Évolution meilleures pratiques
+
+CONTACTS MÉDIAS D'URGENCE :
+- AFP : 01.40.XX.XX.XX
+- Reuters : 01.42.XX.XX.XX
+- Médias énergie : Voir annuaire COM-001
+
+Cette procédure est testée annuellement (exercice de crise).
+Formation média obligatoire pour tous les cadres dirigeants.

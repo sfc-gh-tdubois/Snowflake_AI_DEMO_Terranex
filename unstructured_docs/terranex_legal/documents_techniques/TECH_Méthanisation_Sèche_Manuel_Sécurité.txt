@@ -1,0 +1,39 @@
+DOCUMENT TECHNIQUE Terranex
+Manuel Sécurité - Méthanisation Sèche
+
+RÉFÉRENCE : TECH-Mét-Man-001
+VERSION : 2.2
+DATE : 23/09/2025
+CLASSIFICATION : Usage interne Terranex
+
+1. INTRODUCTION
+Ce document technique détaille les spécifications pour la technologie 
+méthanisation sèche dans le contexte du réseau Terranex.
+
+2. SPÉCIFICATIONS TECHNIQUES
+La méthanisation sèche présente les caractéristiques suivantes :
+- Rendement énergétique : 78%
+- Température de fonctionnement : 41°C
+- Pression de service : 2 bar
+- Temps de séjour : 29 jours
+
+3. EXIGENCES QUALITÉ SPÉCIFIQUES
+- PCS attendu : 11.28 kWh/m³
+- Variabilité maximale : ±4%
+- Impuretés spécifiques : Selon technologie
+- Stabilité production : 93% du temps
+
+4. PROCÉDURES DE CONTRÔLE
+- Analyses en ligne : Paramètres critiques
+- Prélèvements : Selon norme ISO 10715
+- Laboratoire : Accréditation COFRAC obligatoire
+- Fréquence : Adaptée à la technologie
+
+5. MAINTENANCE SPÉCIALISÉE
+- Personnel qualifié : Formation constructeur obligatoire
+- Pièces détachées : Stock sécurité 6 mois
+- Interventions préventives : Planning optimisé
+- Documentation : Traçabilité complète
+
+Ce document est mis à jour selon évolution technologique.
+Diffusion : Personnel technique habilité uniquement.

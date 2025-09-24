@@ -1,0 +1,39 @@
+DOCUMENT TECHNIQUE Terranex
+Spécifications Qualité - Pyrogazéification
+
+RÉFÉRENCE : TECH-Pyr-Spé-001
+VERSION : 2.2
+DATE : 23/09/2025
+CLASSIFICATION : Usage interne Terranex
+
+1. INTRODUCTION
+Ce document technique détaille les spécifications pour la technologie 
+pyrogazéification dans le contexte du réseau Terranex.
+
+2. SPÉCIFICATIONS TECHNIQUES
+La pyrogazéification fonctionne selon les paramètres :
+- Température de gazéification : 934°C
+- Pression de service : 22 bar
+- Temps de séjour : 82 minutes
+- Rendement gazéification : 81%
+
+3. EXIGENCES QUALITÉ SPÉCIFIQUES
+- PCS attendu : 10.56 kWh/m³
+- Variabilité maximale : ±8%
+- Impuretés spécifiques : Selon technologie
+- Stabilité production : 96% du temps
+
+4. PROCÉDURES DE CONTRÔLE
+- Analyses en ligne : Paramètres critiques
+- Prélèvements : Selon norme ISO 10715
+- Laboratoire : Accréditation COFRAC obligatoire
+- Fréquence : Adaptée à la technologie
+
+5. MAINTENANCE SPÉCIALISÉE
+- Personnel qualifié : Formation constructeur obligatoire
+- Pièces détachées : Stock sécurité 6 mois
+- Interventions préventives : Planning optimisé
+- Documentation : Traçabilité complète
+
+Ce document est mis à jour selon évolution technologique.
+Diffusion : Personnel technique habilité uniquement.

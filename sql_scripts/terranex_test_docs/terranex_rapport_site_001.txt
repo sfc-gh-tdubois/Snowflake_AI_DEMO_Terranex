@@ -1,0 +1,26 @@
+Terranex - Rapport de Site de Production
+=====================================
+
+Site ID: SITE_001
+Date de génération: Tue Sep 23 13:38:19 CEST 2025
+Type de document: Rapport de performance
+
+DONNÉES DE PRODUCTION:
+- Énergie injectée: 5150 MWh
+- Volume injecté: 520388 m³
+- Taux d'utilisation: 78%
+- Disponibilité: 90%
+
+QUALITÉ DU GAZ:
+- PCS: 10.76 kWh/m³
+- Indice Wobbe: 13.4
+- H2S: 54 ppm
+- CO2: 41%
+
+OBSERVATIONS:
+- Site conforme aux normes Terranex
+- Production stable sur la période
+- Maintenance préventive à jour
+- Qualité dans les standards réglementaires
+
+Document généré automatiquement par le système Terranex

@@ -1,0 +1,54 @@
+PROCÉDURE INTERNE Terranex
+Gestion Spécifique des Non-Conformités H2S
+
+RÉFÉRENCE : PROC-QUAL-001
+VERSION : 3.5
+DATE : 15/09/2025
+RESPONSABLE : Direction Technique
+
+1. SEUILS CRITIQUES H2S
+- Seuil d'alerte : 3 ppm (surveillance renforcée)
+- Seuil de dépassement : 5 ppm (arrêt injection)
+- Seuil critique : 10 ppm (arrêt réseau zone)
+- Seuil d'urgence : 20 ppm (évacuation site)
+
+2. ACTIONS AUTOMATISÉES
+2.1 DÉTECTION CONTINUE
+- Analyseurs en ligne : Mesure toutes les 15 minutes
+- Seuil d'alerte 3 ppm : Alerte automatique équipe technique
+- Seuil 5 ppm : Arrêt automatique injection (valve sécurité)
+- Double contrôle : Analyse laboratoire sous 2 heures
+
+2.2 NOTIFICATIONS AUTOMATIQUES
+- SMS équipe technique : Immédiat
+- Email direction : Sous 15 minutes
+- Notification producteur : Sous 30 minutes
+- Alerte CRE : Si arrêt > 4 heures
+
+3. PROCÉDURE DE REMISE EN SERVICE
+3.1 ANALYSE DE CAUSE RACINE
+- Investigation équipe technique producteur
+- Vérification système désulfuration
+- Contrôle qualité intrants
+- Validation procédé de production
+
+3.2 TESTS DE REMISE EN SERVICE
+- 3 analyses consécutives conformes (< 3 ppm)
+- Test injection débit réduit (25% nominal)
+- Surveillance renforcée 48 heures
+- Validation finale direction technique Terranex
+
+4. PÉNALITÉS ET INDEMNISATIONS
+- H2S 5-10 ppm : 500€/heure + coûts analyse
+- H2S > 10 ppm : 1000€/heure + investigation
+- Récidive < 30 jours : Pénalité doublée
+- 3 incidents/trimestre : Audit sécurité obligatoire
+
+5. AMÉLIORATION CONTINUE
+- Analyse mensuelle des tendances H2S
+- Formation producteurs sur désulfuration
+- Veille technologique équipements
+- Retour d'expérience inter-sites
+
+Cette procédure est révisée trimestriellement.
+Formation obligatoire : Tout personnel technique.

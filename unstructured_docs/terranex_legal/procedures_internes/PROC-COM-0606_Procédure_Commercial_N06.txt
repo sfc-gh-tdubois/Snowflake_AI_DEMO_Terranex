@@ -1,0 +1,82 @@
+PROCÉDURE INTERNE Terranex
+Commercial - Procédure Opérationnelle #06
+
+RÉFÉRENCE : PROC-COM-0606
+VERSION : 1.7
+DATE : 23/09/2025
+RESPONSABLE : Direction Commercial
+
+1. OBJET ET CHAMP D'APPLICATION
+Cette procédure définit les modalités de gestion commercial 
+pour les activités de transport de biométhane Terranex.
+
+2. RÉFÉRENCES NORMATIVES
+- Code de l'énergie : Articles L.452-1 à L.452-5
+- Délibération CRE 2024-001 du 15/01/2024
+- Norme NF EN 16723-1 : Spécifications biométhane
+- ISO 9001:2015 : Système management qualité
+- ISO 14001:2015 : Management environnemental
+
+3. DÉFINITIONS ET ABRÉVIATIONS
+- Terranex : Gestionnaire réseau transport gaz
+- CRE : Commission de Régulation de l'Énergie
+- PCS : Pouvoir Calorifique Supérieur
+- H2S : Sulfure d'hydrogène
+- COV : Composés Organiques Volatils
+
+4. RESPONSABILITÉS
+4.1 DIRECTION COMMERCIAL
+- Définition politique commercial
+- Validation procédures opérationnelles
+- Pilotage indicateurs performance
+- Reporting direction générale
+
+4.2 ÉQUIPES OPÉRATIONNELLES
+- Application procédures terrain
+- Remontée anomalies et propositions
+- Formation continue obligatoire
+- Respect consignes sécurité
+
+5. PROCESSUS OPÉRATIONNEL
+5.1 PHASE 1 : PRÉPARATION
+- Planification interventions
+- Vérification prérequis
+- Préparation équipements/outils
+- Coordination parties prenantes
+
+5.2 PHASE 2 : EXÉCUTION
+- Application check-lists
+- Contrôles qualité continus
+- Documentation temps réel
+- Gestion des aléas
+
+5.3 PHASE 3 : VALIDATION
+- Contrôles conformité
+- Tests fonctionnels
+- Validation hiérarchique
+- Clôture administrative
+
+6. INDICATEURS DE PERFORMANCE
+- Taux de conformité : > 98%
+- Délai moyen intervention : < 4h
+- Satisfaction clients : > 95%
+- Coût unitaire : Optimisation continue
+
+7. AMÉLIORATION CONTINUE
+- Revue mensuelle indicateurs
+- Analyse écarts et non-conformités
+- Plan d'actions correctives
+- Mise à jour procédure si nécessaire
+
+8. FORMATION ET SENSIBILISATION
+- Formation initiale : 2 jours
+- Recyclage annuel : 1 jour
+- Évaluation compétences : Annuelle
+- Habilitations spécifiques : Selon poste
+
+Cette procédure fait partie du système qualité Terranex.
+Révision annuelle obligatoire.
+Prochaine révision : Commercial 2026
+
+Document contrôlé - Diffusion restreinte
+© Terranex 2025 - Tous droits réservés

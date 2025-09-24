@@ -1,0 +1,84 @@
+PROCÉDURE INTERNE Terranex
+Maintenance Préventive Postes Haute Pression (67 bar)
+
+RÉFÉRENCE : PROC-MAIN-005
+VERSION : 2.3
+DATE : 05/09/2025
+RESPONSABLE : Direction Maintenance
+
+1. PÉRIMÈTRE D'APPLICATION
+Cette procédure s'applique à tous les postes d'injection haute pression 
+(67 bar) du réseau Terranex, soit 13 postes répartis sur le territoire.
+
+2. PLANIFICATION MAINTENANCE
+2.1 FRÉQUENCES RÉGLEMENTAIRES
+- Inspection générale : Annuelle (ESP - Équipement Sous Pression)
+- Vérification périodique : Tous les 18 mois
+- Requalification : Tous les 5 ans
+- Épreuve hydraulique : Tous les 10 ans
+
+2.2 MAINTENANCE PRÉVENTIVE RENFORCÉE
+- Contrôle mensuel : Vannes, capteurs, systèmes sécurité
+- Contrôle trimestriel : Compression, filtration, régulation
+- Contrôle semestriel : Canalisation, supports, isolation
+- Contrôle annuel : Structure, fondations, mise à la terre
+
+3. INTERVENTIONS SPÉCIALISÉES
+3.1 CONTRÔLES NON DESTRUCTIFS
+- Ultrasons : Épaisseur parois, défauts internes
+- Magnétoscopie : Fissures surfaces
+- Ressuage : Défauts débouchants
+- Radiographie : Soudures critiques
+
+3.2 ÉTALONNAGE ÉQUIPEMENTS
+- Manomètres : Mensuel (±0,5% précision)
+- Débitmètres : Trimestriel (±1% précision)
+- Analyseurs gaz : Mensuel (étalons certifiés)
+- Systèmes sécurité : Semestriel (test fonctionnel)
+
+4. ARRÊTS PROGRAMMÉS
+4.1 PRÉPARATION (J-90 à J-30)
+- Coordination producteurs : Réduction injection
+- Commande pièces : Stock sécurité + spécifiques
+- Planification équipes : Internes + prestataires
+- Autorisations : Préfecture si impact sécurité
+
+4.2 EXÉCUTION (J-1 à J+X)
+- Consignation : Procédure CONS-001
+- Interventions : Selon planning détaillé
+- Contrôles : Check-lists obligatoires
+- Tests : Validation avant remise en service
+
+4.3 REMISE EN SERVICE (J+X à J+X+3)
+- Tests étanchéité : Pression d'épreuve
+- Tests fonctionnels : Tous systèmes
+- Étalonnage final : Instruments de mesure
+- Validation : Commission interne + organisme agréé
+
+5. GESTION DES ANOMALIES
+5.1 ANOMALIES MINEURES
+- Réparation immédiate : Si possible
+- Report intervention : Planification ultérieure
+- Surveillance renforcée : Jusqu'à correction
+- Documentation : Fiche anomalie ANOM-001
+
+5.2 ANOMALIES MAJEURES
+- Arrêt immédiat : Si risque sécurité
+- Investigation : Équipe spécialisée
+- Réparation d'urgence : Mobilisation exceptionnelle
+- Notification : Autorités compétentes
+
+6. DOCUMENTATION OBLIGATOIRE
+- Rapport de maintenance : MAIN-RAP-001
+- Certificats de conformité : Organismes agréés
+- Procès-verbaux d'épreuve : Contrôles réglementaires
+- Fiches d'intervention : Détail opérations
+
+7. AMÉLIORATION CONTINUE
+- Analyse MTBF : Temps moyen entre pannes
+- Optimisation planning : Réduction impact
+- Évolution technologique : Veille équipements
+- Formation continue : Équipes maintenance
+
+Cette procédure respecte la réglementation ESP (DESP 2014/68/UE).
+Révision annuelle obligatoire.

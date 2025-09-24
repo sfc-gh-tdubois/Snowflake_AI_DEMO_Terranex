@@ -1,0 +1,94 @@
+PROCÉDURE INTERNE Terranex
+Reporting Réglementaire Spécifique Pyrogazéification
+
+RÉFÉRENCE : PROC-REG-004
+VERSION : 1.2
+DATE : 10/09/2025
+RESPONSABLE : Direction Réglementaire
+
+1. OBLIGATIONS SPÉCIFIQUES PYROGAZÉIFICATION
+La pyrogazéification étant une technologie innovante, elle fait l'objet 
+d'un reporting renforcé auprès de la CRE selon délibération 2024-001.
+
+2. REPORTING MENSUEL OBLIGATOIRE
+2.1 DONNÉES DE PRODUCTION
+- Volume total produit (m³ et MWh)
+- Répartition par type d'intrants (% massique)
+- Consommation énergétique du procédé (MWh)
+- Rendement énergétique global (%)
+- Taux de disponibilité installation (%)
+
+2.2 ANALYSES QUALITÉ ÉTENDUES
+- PCS, Wobbe, H2S, CO2 : Moyennes mensuelles
+- Chromatographie complète : C1 à C6+
+- Composés organiques volatils (COV) : Liste complète
+- Métaux lourds : Hg, Pb, As, Cd, Ni
+- Composés soufrés : H2S, mercaptans, sulfures
+
+2.3 DONNÉES ENVIRONNEMENTALES
+- Émissions atmosphériques : NOx, SOx, particules
+- Rejets aqueux : Caractérisation complète
+- Déchets solides : Quantités et filières valorisation
+- Nuisances sonores : Mesures périmétriques
+- Consommation eau : Volumes et qualité rejets
+
+3. REPORTING TRIMESTRIEL APPROFONDI
+3.1 BILAN TECHNIQUE
+- Performance énergétique : Évolution rendements
+- Incidents techniques : Analyse causes racines
+- Maintenance : Préventive et corrective
+- Modifications process : Améliorations apportées
+
+3.2 BILAN ÉCONOMIQUE
+- Coûts de production : Détail par poste
+- Investissements : Réalisés et programmés
+- Rentabilité : Indicateurs économiques
+- Emplois : Directs et indirects créés
+
+3.3 BILAN ENVIRONNEMENTAL
+- Bilan carbone : Émissions évitées vs fossile
+- Économie circulaire : Valorisation déchets
+- Impact local : Emploi, fiscalité, acceptabilité
+- Comparaison technologies : Vs méthanisation classique
+
+4. REPORTING ANNUEL STRATÉGIQUE
+4.1 SYNTHÈSE ANNUELLE
+- Objectifs vs réalisations
+- Évolution réglementaire impactante
+- Projets de développement
+- Perspectives technologiques
+
+4.2 PROSPECTIVE
+- Prévisions production N+1, N+2, N+5
+- Investissements programmés
+- Évolutions technologiques envisagées
+- Analyse des risques futurs
+
+5. MODALITÉS DE TRANSMISSION
+5.1 PORTAIL CRE SÉCURISÉ
+- Connexion : Certificat électronique
+- Format : XML structuré + PDF synthèse
+- Délais : 15 du mois suivant (mensuel)
+- Validation : Signature électronique
+
+5.2 CONTRÔLES QUALITÉ INTERNE
+- Validation technique : Service ingénierie
+- Validation réglementaire : Service juridique
+- Validation financière : Contrôle de gestion
+- Validation finale : Direction générale
+
+6. SANCTIONS EN CAS DE DÉFAILLANCE
+- Retard < 5 jours : Rappel formel
+- Retard 5-15 jours : Mise en demeure
+- Retard > 15 jours : Amende 10 000€
+- Données incomplètes : Amende 5 000€
+- Données erronées : Amende 15 000€ + audit
+
+7. ARCHIVAGE ET TRAÇABILITÉ
+- Conservation : 10 ans minimum
+- Support : Numérique sécurisé + papier
+- Accès : Personnes habilitées uniquement
+- Audit : Traçabilité complète des modifications
+
+Cette procédure est mise à jour selon évolution réglementaire.
+Formation annuelle obligatoire équipes concernées.
